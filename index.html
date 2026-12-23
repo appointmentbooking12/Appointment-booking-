@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appointment Booking | Multispeciality Hospital</title>
+<meta name="description" content="Multispeciality hospital appointment booking, OPD, emergency and specialist consultations. Call or WhatsApp 07002159509.">
+<style>
+:root{--navy:#123451;--teal:#0b9f9a;--mint:#e9f8f6;--ink:#243447;--muted:#667788;--white:#fff;--orange:#ff9b54}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7fbfc}
+a{text-decoration:none;color:inherit}.topbar{background:var(--navy);color:#fff;padding:10px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px}
+header{background:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 16px #102e4210}.nav{max-width:1200px;margin:auto;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--navy);font-size:21px}.brandmark{width:42px;height:42px;background:var(--teal);color:white;border-radius:13px;display:grid;place-items:center;font-size:27px}.navlinks{display:flex;align-items:center;gap:22px;font-size:14px;color:#4b6070}.navlinks a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border-radius:12px;font-weight:700;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--teal);color:white}.call{background:var(--navy);color:white}.wa{background:#20b765;color:white}.light{background:white;color:var(--navy);border:1px solid #dce8ec}
+.hero{max-width:1200px;margin:28px auto;padding:0 5%;display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center}.eyebrow{display:inline-block;background:#dff5f2;color:#087d79;border-radius:30px;padding:8px 13px;font-weight:700;font-size:13px}.hero h1{font-size:clamp(32px,4.3vw,56px);line-height:1.12;color:var(--navy);margin:18px 0}.hero h1 span{color:var(--teal)}.hero p{font-size:17px;line-height:1.7;color:var(--muted);max-width:560px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}.phone{font-size:20px;font-weight:800;color:var(--navy);margin:12px 0}.hero-photo{position:relative}.hero-photo img{width:100%;height:440px;object-fit:cover;border-radius:28px;box-shadow:0 20px 55px #12345122}.float-card{position:absolute;bottom:20px;left:-18px;background:white;padding:17px 20px;border-radius:16px;box-shadow:0 10px 30px #12345122;font-weight:700}.float-card small{display:block;color:var(--muted);font-weight:400;margin-top:5px}
+.stats{max-width:1100px;margin:0 auto 45px;padding:20px 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{background:white;border:1px solid #e6eff1;border-radius:16px;padding:20px;text-align:center}.stat strong{font-size:23px;color:var(--teal);display:block}.stat span{font-size:13px;color:var(--muted);display:block;margin-top:6px}
+section{padding:58px 5%}.section-inner{max-width:1200px;margin:auto}.section-head{text-align:center;margin-bottom:30px}.section-head .eyebrow{margin-bottom:12px}.section-head h2{font-size:clamp(27px,3vw,38px);color:var(--navy);margin:8px 0}.section-head p{color:var(--muted);line-height:1.6;max-width:650px;margin:10px auto}
+.services{background:white}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:24px;border:1px solid #e6eff1;border-radius:18px;background:#fbfefe}.service .ico{width:48px;height:48px;border-radius:14px;background:var(--mint);display:grid;place-items:center;font-size:24px}.service h3{color:var(--navy);margin:16px 0 8px}.service p{color:var(--muted);line-height:1.55;font-size:14px;margin:0 0 16px}.service a{color:var(--teal);font-weight:700;font-size:14px}
+.gallery{background:#f2f9fa}.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.gallery-grid img{width:100%;height:210px;object-fit:cover;border-radius:16px}.gallery-grid img:first-child{grid-column:span 2;height:260px}
+.booking{background:linear-gradient(130deg,#123451,#0a7e83);color:white}.booking .section-head h2,.booking .section-head p{color:white}.booking-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:start}.contact-panel{background:#ffffff14;border:1px solid #ffffff35;padding:25px;border-radius:20px}.contact-panel h3{margin-top:0}.contact-panel p{line-height:1.7;color:#e2f3f4}.contact-panel .btn{width:100%;margin:7px 0}.formbox{background:white;color:var(--ink);border-radius:20px;padding:25px}.formbox h3{margin-top:0;color:var(--navy)}form{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:13px;font-weight:700;color:#526575}input,select,textarea{display:block;width:100%;margin-top:7px;padding:13px;border:1px solid #dce7eb;border-radius:10px;font:inherit;background:#fbfefe}textarea{grid-column:span 2;min-height:90px;resize:vertical}.formbox button{grid-column:span 2}
+.footer{background:#0c263b;color:#d8e6ed;padding:30px 5%;text-align:center}.footer strong{color:white}.footer p{line-height:1.7;font-size:13px}.sticky-cta{display:none}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr}.hero-photo img{height:320px}.float-card{left:10px}.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid img:first-child{grid-column:span 2}.booking-layout{grid-template-columns:1fr}}
+@media(max-width:520px){.topbar{justify-content:center;text-align:center}.hero{margin-top:18px}.hero-actions .btn{flex:1}.cards{grid-template-columns:1fr}.gallery-grid img{height:160px}.gallery-grid img:first-child{height:200px}form{grid-template-columns:1fr}textarea,.formbox button{grid-column:span 1}.sticky-cta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:20;padding:9px;background:white;box-shadow:0 -5px 20px #12345118;gap:8px}.sticky-cta .btn{flex:1;padding:12px}.footer{padding-bottom:80px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>🩺 Multispeciality Hospital • Patient-first care</span><span>📞 24-hour contact: <strong>07002159509</strong></span></div>
+<header><nav class="nav">
+<a class="brand" href="#"><span class="brandmark">✚</span><span>Appointment Booking<small style="display:block;font-size:10px;color:#6b8291;font-weight:600;letter-spacing:1px">MULTISPECIALITY CARE</small></span></a>
+<div class="navlinks"><a href="#services">Specialities</a><a href="#gallery">Hospital Gallery</a><a href="#booking">Book Appointment</a></div>
+<a class="btn primary" href="#booking">Book Appointment ↗</a>
+</nav></header>
+<main>
+<div class="hero">
+<div><span class="eyebrow">✦ Caring for you, every day</span>
+<h1>Expert Healthcare for Your Family — <span>All Under One Roof</span></h1>
+<p>Explore multispeciality care, OPD consultations, diagnostic support and emergency assistance. Connect with our appointment desk to ask about services and availability.</p>
+<div class="hero-actions"><a class="btn primary" href="#booking">📅 Book Appointment</a><a class="btn wa" href="https://wa.me/917002159509" target="_blank" rel="noopener">WhatsApp Us</a><a class="btn call" href="tel:+917002159509">☎ Call Now</a></div>
+<div class="phone">📞 07002159509</div>
+</div>
+<div class="hero-photo"><img src="https://images.unsplash.com/photo-158677န" alt="Hospital care" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1100&q=85'"><div class="float-card">🕒 Patient support, day & night<small>Call to confirm appointment and service availability</small></div></div>
+</div>
+<div class="stats"><div class="stat"><strong>24/7</strong><span>Contact Support</span></div><div class="stat"><strong>OPD</strong><span>Consultation Support</span></div><div class="stat"><strong>Multi</strong><span>Speciality Services</span></div><div class="stat"><strong>Care</strong><span>Patient-focused</span></div></div>
+<section class="services" id="services"><div class="section-inner"><div class="section-head"><span class="eyebrow">Our Departments</span><h2>Healthcare Services & Specialities</h2><p>Contact the appointment desk to confirm doctors, timings, fees and available facilities.</p></div>
+<div class="cards">
+<div class="service"><div class="ico">❤️</div><h3>Cardiology</h3><p>Heart health consultation and specialist appointment assistance.</p><a href="https://wa.me/917002159509?text=I%20want%20to%20ask%20about%20Cardiology" target="_blank">Enquire →</a></div>
+<div class="service"><div class="ico">🦴</div><h3>Orthopedics</h3><p>Bone, joint and mobility care appointment enquiries.</p><a href="https://wa.me/917002159509?text=I%20want%20to%20ask%20about%20Orthopedics" target="_blank">Enquire →</a></div>
+<div class="service"><div class="ico">👩‍⚕️</div><h3>Gynecology</h3><p>Women's health consultation and booking support.</p><a href="https://wa.me/917002159509?text=I%20want%20to%20ask%20about%20Gynecology" target="_blank">Enquire →</a></div>
+<div class="service"><div class="ico">👂</div><h3>ENT</h3><p>Ear, nose and throat specialist appointment enquiries.</p><a href="https://wa.me/917002159509?text=I%20want%20to%20ask%20about%20ENT" target="_blank">Enquire →</a></div>
+<div class="service"><div class="ico">🩻</div><h3>Diagnostics</h3><p>Ask about ultrasound, CT, MRI and diagnostic availability.</p><a href="https://wa.me/917002159509?text=I%20want%20to%20ask%20about%20Diagnostics" target="_blank">Enquire →</a></div>
+<div class="service"><div class="ico">🚑</div><h3>Emergency & ICU</h3><p>For urgent medical needs, call emergency services immediately. Contact us to ask about facility availability.</p><a href="tel:+917002159509">Call contact desk →</a></div>
+</div></div></section>
+<section class="gallery" id="gallery"><div class="section-inner"><div class="section-head"><span class="eyebrow">Hospital Gallery</span><h2>A Look at Modern Healthcare</h2><p>Illustrative healthcare and hospital photographs.</p></div>
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=900&q=85" alt="Hospital corridor">
+<img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=85" alt="Medical professional" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=85'">
+<img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=85" alt="Doctor consultation">
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=85" alt="Medical care" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=85'">
+<img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&w=800&q=85" alt="Healthcare staff">
+<img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=85" alt="Clinical examination">
+<img src="https://images.unsplash.com/photo-1511174511562-5f7f18b874f8?auto=format&fit=crop&w=800&q=85" alt="Hospital room">
+</div></div></section>
+<section class="booking" id="booking"><div class="section-inner"><div class="section-head"><span class="eyebrow">Appointment Desk</span><h2>Request an Appointment</h2><p>Enter your details, then send your request through WhatsApp. Appointment is not confirmed until the hospital desk replies.</p></div>
+<div class="booking-layout"><div class="contact-panel"><h3>Contact Appointment Booking</h3><p>For consultation enquiries, timings and appointment requests, contact the desk directly.</p><p style="font-size:24px;font-weight:800;color:white">07002159509</p><a class="btn wa" href="https://wa.me/917002159509" target="_blank" rel="noopener">✆ WhatsApp Appointment Desk</a><a class="btn light" href="tel:+917002159509">☎ Call 07002159509</a><a class="btn light" href="#services">Explore Specialities</a></div>
+<div class="formbox"><h3>Patient Appointment Request</h3><form id="appointmentForm"><label>Patient name<input required id="patient" placeholder="Enter full name"></label><label>Phone number<input required id="phone" type="tel" pattern="[0-9+\-\s]{10,15}" placeholder="Your contact number"></label><label>Speciality<select id="speciality" required><option value="">Choose department</option><option>Cardiology</option><option>Orthopedics</option><option>Gynecology</option><option>ENT</option><option>Diagnostics</option><option>Emergency / ICU enquiry</option><option>General OPD</option></select></label><label>Preferred date<input id="date" type="date" required></label><textarea id="message" placeholder="Symptoms or additional information (optional)"></textarea><button class="btn primary" type="submit">Send Request via WhatsApp →</button></form></div></div></div></section>
+</main>
+<footer class="footer"><strong>Appointment Booking | Multispeciality Hospital</strong><p>Contact: <a href="tel:+917002159509">07002159509</a> • <a href="https://wa.me/917002159509">WhatsApp</a></p><p>Website uses illustrative photos and generic service descriptions. Please verify hospital name, address, licenses, doctors, facilities, and emergency availability before publishing. For medical emergencies in India, call 112 or seek immediate emergency care.</p><p>© Appointment Booking. All rights reserved.</p></footer>
+<div class="sticky-cta"><a class="btn call" href="tel:+917002159509">☎ Call</a><a class="btn wa" href="https://wa.me/917002159509" target="_blank" rel="noopener">WhatsApp</a><a class="btn primary" href="#booking">Appointment</a></div>
+<script>
+document.getElementById('appointmentForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('patient').value.trim();
+ const phone=document.getElementById('phone').value.trim();
+ const spec=document.getElementById('speciality').value;
+ const date=document.getElementById('date').value;
+ const msg=document.getElementById('message').value.trim();
+ const text=`Appointment request%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ADepartment: ${encodeURIComponent(spec)}%0APreferred date: ${encodeURIComponent(date)}%0AAdditional details: ${encodeURIComponent(msg)}`;
+ window.open('https://wa.me/917002159509?text='+text,'_blank');
+});
+</script>
+</body></html>
